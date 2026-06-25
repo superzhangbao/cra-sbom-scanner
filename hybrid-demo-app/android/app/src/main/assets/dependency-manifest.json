@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "0.1.0",
+  "application": {
+    "name": "Hybrid CRA Demo",
+    "packageName": "com.example.hybriddemo",
+    "versionName": "1.0.0",
+    "versionCode": 1
+  },
+  "components": [
+    {"ecosystem": "maven", "group": "com.squareup.retrofit2", "name": "retrofit", "version": "2.11.0", "license": "Apache-2.0", "usedBy": "native-android", "isTopLevel": true},
+    {"ecosystem": "maven", "group": "com.squareup.okhttp3", "name": "okhttp", "version": "4.12.0", "license": "Apache-2.0", "usedBy": "native-android", "isTopLevel": true},
+    {"ecosystem": "maven", "group": "androidx.room", "name": "room-runtime", "version": "2.6.1", "license": "Apache-2.0", "usedBy": "native-android", "isTopLevel": true},
+    {"ecosystem": "maven", "group": "androidx.work", "name": "work-runtime-ktx", "version": "2.9.1", "license": "Apache-2.0", "usedBy": "native-android", "isTopLevel": true},
+    {"ecosystem": "maven", "group": "io.coil-kt", "name": "coil-compose", "version": "2.7.0", "license": "Apache-2.0", "usedBy": "native-android", "isTopLevel": true},
+    {"ecosystem": "maven", "group": "com.google.dagger", "name": "hilt-android", "version": "2.51.1", "license": "Apache-2.0", "usedBy": "native-android", "isTopLevel": true},
+    {"ecosystem": "pub", "name": "dio", "version": "5.7.0", "license": "MIT", "usedBy": "flutter", "isTopLevel": true},
+    {"ecosystem": "pub", "name": "flutter_riverpod", "version": "2.5.1", "license": "MIT", "usedBy": "flutter", "isTopLevel": true},
+    {"ecosystem": "pub", "name": "fl_chart", "version": "0.69.0", "license": "MIT", "usedBy": "flutter", "isTopLevel": true},
+    {"ecosystem": "npm", "name": "axios", "version": "1.7.7", "license": "MIT", "usedBy": "react-native", "isTopLevel": true},
+    {"ecosystem": "npm", "name": "@react-navigation/native", "version": "6.1.18", "license": "MIT", "usedBy": "react-native", "isTopLevel": true},
+    {"ecosystem": "npm", "name": "react-native-mmkv", "version": "2.12.2", "license": "MIT", "usedBy": "react-native", "isTopLevel": true}
+  ]
+}

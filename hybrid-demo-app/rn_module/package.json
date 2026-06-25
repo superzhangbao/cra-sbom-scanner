@@ -1,0 +1,26 @@
+{
+  "name": "rn-sbom-feature",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "lint": "eslint .",
+    "bundle:android": "react-native bundle --platform android --dev false --entry-file index.js --bundle-output dist/index.android.bundle --assets-dest dist/assets"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "1.24.0",
+    "@react-navigation/native": "6.1.18",
+    "@react-navigation/native-stack": "6.11.0",
+    "axios": "1.7.7",
+    "lottie-react-native": "6.7.2",
+    "react": "18.2.0",
+    "react-native": "0.74.5",
+    "react-native-device-info": "11.1.0",
+    "react-native-mmkv": "2.12.2",
+    "react-native-svg": "15.6.0"
+  },
+  "devDependencies": {
+    "@babel/core": "7.25.2",
+    "@react-native-community/cli": "15.0.1",
+    "typescript": "5.5.4"
+  }
+}
